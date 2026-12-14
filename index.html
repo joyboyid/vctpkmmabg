@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VCT Puskesmas Masbagik Baru — Layanan Tes HIV Sukarela | SI POCI BERTASBIH</title>
+  <meta name="description" content="VCT Puskesmas Masbagik Baru: layanan konseling dan tes HIV sukarela yang gratis, rahasia, dan tanpa stigma di Kabupaten Lombok Timur. Rumah bagi program inovasi SI POCI BERTASBIH." />
+  <meta name="theme-color" content="#14285C" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VCT Puskesmas Masbagik Baru — Tes HIV Sukarela, Gratis &amp; Rahasia" />
+  <meta property="og:description" content="Konseling dan tes HIV sukarela di Lombok Timur. Gratis, rahasia, tanpa stigma — bersama program SI POCI BERTASBIH." />
+  <meta property="og:locale" content="id_ID" />
+
+  <link rel="icon" type="image/png" href="asset/img/favicon.png" />
+  <link rel="apple-touch-icon" href="asset/img/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="asset/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="asset/css/site.css" />
+  <noscript>
+    <style>.reveal { opacity: 1; transform: none; }</style>
+  </noscript>
+</head>
+
+<body class="bg-cream font-sans text-ink antialiased">
+
+  <a href="#konten" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-forest focus:px-4 focus:py-2 focus:text-cream">
+    Lompat ke konten
+  </a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="sticky top-0 z-40 border-b border-forest/10 bg-cream/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3.5">
+      <a href="index.html" class="group flex items-center gap-3" aria-label="Beranda VCT Puskesmas Masbagik Baru">
+        <img src="asset/img/logo-vct-256.png" alt="Logo VCT Puskesmas Masbagik Baru" width="44" height="44"
+             class="h-11 w-11 shrink-0 rounded-full bg-white ring-1 ring-forest/10" />
+        <span class="leading-tight">
+          <span class="block font-display text-lg font-semibold tracking-tight text-forest">VCT <span class="text-clay">Masbagik Baru</span></span>
+          <span class="block text-[11px] font-medium uppercase tracking-widest text-moss">Puskesmas &middot; Lombok Timur</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-5 text-sm font-semibold text-forest/80 lg:flex xl:gap-7" aria-label="Navigasi utama">
+        <a href="#tentang" class="transition hover:text-clay">Tentang</a>
+        <a href="#pilar" class="transition hover:text-clay">Pilar</a>
+        <a href="#alur" class="transition hover:text-clay">Alur Layanan</a>
+        <a href="#mitos" class="transition hover:text-clay">Mitos &amp; Fakta</a>
+        <a href="blog.html" class="transition hover:text-clay">Blog</a>
+        <a href="#nilai" class="transition hover:text-clay">Nilai Inovasi</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="#kontak" class="hidden rounded-full bg-forest px-5 py-2.5 text-sm font-semibold text-cream transition hover:bg-moss sm:inline-block">
+          Chat Pendamping
+        </a>
+        <button id="menuBtn" type="button" class="grid h-11 w-11 place-items-center rounded-xl border border-forest/20 text-forest lg:hidden"
+          aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-forest/10 bg-cream px-5 pb-5 pt-2 lg:hidden">
+      <nav class="flex flex-col gap-1 text-sm font-semibold text-forest" aria-label="Navigasi seluler">
+        <a href="#tentang" class="rounded-lg px-3 py-2.5 hover:bg-sand">Tentang</a>
+        <a href="#pilar" class="rounded-lg px-3 py-2.5 hover:bg-sand">Pilar BERTASBIH</a>
+        <a href="#alur" class="rounded-lg px-3 py-2.5 hover:bg-sand">Alur Layanan</a>
+        <a href="#mitos" class="rounded-lg px-3 py-2.5 hover:bg-sand">Mitos &amp; Fakta</a>
+        <a href="blog.html" class="rounded-lg px-3 py-2.5 hover:bg-sand">Blog &amp; Video</a>
+        <a href="#nilai" class="rounded-lg px-3 py-2.5 hover:bg-sand">Nilai Inovasi</a>
+        <a href="#kontak" class="rounded-lg px-3 py-2.5 hover:bg-sand">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten">
+
+    <!-- ============ HERO ============ -->
+    <section class="relative overflow-hidden">
+      <div class="motif pointer-events-none absolute inset-0 opacity-60" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -left-40 top-10 h-96 w-96 rounded-full bg-gold/15 blur-3xl" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -right-32 bottom-0 h-[28rem] w-[28rem] rounded-full bg-clay/10 blur-3xl" aria-hidden="true"></div>
+
+      <div class="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-16 pt-14 lg:grid-cols-[1.15fr_0.85fr] lg:pb-24 lg:pt-20">
+        <div class="reveal">
+          <p class="inline-flex items-center gap-2 rounded-full border border-forest/15 bg-white/70 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-moss">
+            <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+            Layanan VCT &middot; Kabupaten Lombok Timur
+          </p>
+
+          <h1 class="mt-5 font-display text-5xl font-semibold leading-[1.02] tracking-tight text-forest sm:text-6xl lg:text-7xl">
+            <span class="block">VCT</span>
+            <span class="block text-clay">Masbagik Baru</span>
+          </h1>
+
+          <p class="mt-5 max-w-xl text-base leading-relaxed text-forest/75 sm:text-lg">
+            Konseling dan tes HIV sukarela yang <strong class="font-semibold text-forest">gratis, rahasia, dan tanpa
+            menghakimi</strong> — didampingi sejak sebelum tes sampai keputusan berikutnya.
+          </p>
+
+          <p class="mt-6 max-w-lg text-sm leading-relaxed text-forest/70">
+            Kami juga menjadi rumah bagi program inovasi
+            <a href="#tentang" class="font-semibold text-forest underline decoration-clay/40 underline-offset-4 transition hover:text-clay">SI POCI BERTASBIH</a> —
+            <span class="font-display italic text-forest">Bersama Peduli, Berani Tes, Patuh Terapi, Tanpa Stigma.</span>
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#kontak" class="inline-flex items-center gap-2 rounded-full bg-clay px-6 py-3.5 text-sm font-semibold text-cream shadow-soft transition hover:bg-clay/90">
+              Mulai konseling
+              <svg viewBox="0 0 20 20" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" />
+              </svg>
+            </a>
+            <a href="#alur" class="inline-flex items-center gap-2 rounded-full border-2 border-forest/20 px-6 py-3.5 text-sm font-semibold text-forest transition hover:border-forest/40 hover:bg-white/60">
+              Kenali alur layanan
+            </a>
+          </div>
+
+          <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-forest/70">
+            <li class="inline-flex items-center gap-2">
+              <svg viewBox="0 0 20 20" class="h-4 w-4 text-moss" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Gratis
+            </li>
+            <li class="inline-flex items-center gap-2">
+              <svg viewBox="0 0 20 20" class="h-4 w-4 text-moss" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Rahasia
+            </li>
+            <li class="inline-flex items-center gap-2">
+              <svg viewBox="0 0 20 20" class="h-4 w-4 text-moss" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Tanpa stigma
+            </li>
+          </ul>
+
+          <a href="blog.html" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-clay transition hover:gap-3">
+            Baca tips &amp; tonton video pendek
+            <svg viewBox="0 0 20 20" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 10h12M11 5l5 5-5 5" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Kartu identitas layanan -->
+        <div class="reveal relative mx-auto w-full max-w-sm">
+          <div class="motif-light absolute -inset-6 rounded-[2.5rem] opacity-80" aria-hidden="true"></div>
+
+          <div class="relative rotate-1 rounded-[2rem] border border-forest/10 bg-white p-8 text-center shadow-soft">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.25em] text-moss">Voluntary Counseling &amp; Testing</p>
+
+            <img src="asset/img/logo-vct.png" alt="Logo VCT Puskesmas Masbagik Baru" width="220" height="220"
+                 class="mx-auto mt-5 h-40 w-40" />
+
+            <p class="mt-5 font-display text-2xl font-semibold leading-snug text-forest">Tes HIV tanpa takut.</p>
+            <p class="mt-2 text-sm leading-relaxed text-forest/65">
+              Satu percakapan, satu pemeriksaan, satu langkah yang kamu kendalikan.
+            </p>
+
+            <div class="mt-6 flex flex-wrap justify-center gap-2">
+              <span class="rounded-full border border-forest/15 bg-cream px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-forest/70">Konseling</span>
+              <span class="rounded-full border border-forest/15 bg-cream px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-forest/70">Tes HIV</span>
+              <span class="rounded-full border border-forest/15 bg-cream px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-forest/70">Rujukan ARV</span>
+              <span class="rounded-full border border-forest/15 bg-cream px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-forest/70">Pendampingan</span>
+            </div>
+          </div>
+
+          <div class="absolute -bottom-5 -left-4 rotate-[-3deg] rounded-xl border border-forest/10 bg-cream px-4 py-2.5 text-xs font-semibold text-forest shadow-soft">
+            <span class="text-clay">100%</span> rahasia
+          </div>
+          <div class="absolute -top-4 right-6 hidden rotate-2 rounded-xl border border-forest/10 bg-gold px-4 py-2.5 text-xs font-bold text-forest shadow-soft sm:block">
+            0 Stigma
+          </div>
+        </div>
+      </div>
+
+      <!-- Strip statistik -->
+      <div class="relative border-y border-forest/10 bg-white/50">
+        <div class="mx-auto grid max-w-6xl grid-cols-1 divide-y divide-forest/10 px-5 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+          <div class="flex items-baseline gap-3 py-5 sm:justify-center">
+            <span class="font-display text-3xl font-semibold text-clay">9</span>
+            <span class="text-sm font-medium text-forest/70">pilar program BERTASBIH</span>
+          </div>
+          <div class="flex items-baseline gap-3 py-5 sm:justify-center">
+            <span class="font-display text-3xl font-semibold text-clay">4</span>
+            <span class="text-sm font-medium text-forest/70">langkah layanan VCT</span>
+          </div>
+          <div class="flex items-baseline gap-3 py-5 sm:justify-center">
+            <span class="font-display text-3xl font-semibold text-clay">0</span>
+            <span class="text-sm font-medium text-forest/70">stigma di ruang layanan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TENTANG ============ -->
+    <section id="tentang" class="scroll-mt-24 py-20 lg:py-28">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
+          <div class="reveal">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-clay">VCT &amp; program inovasi</p>
+            <h2 class="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight text-forest sm:text-5xl">
+              Layanan VCT,<br />gerakan POCI.
+            </h2>
+            <p class="mt-6 text-base leading-relaxed text-forest/75">
+              <strong class="font-semibold text-forest">VCT</strong> (Voluntary Counseling and Testing) adalah layanan
+              konseling dan tes HIV yang bersifat sukarela. Di Puskesmas Masbagik Baru, layanan ini berjalan dengan
+              tiga prinsip: <strong class="font-semibold text-forest">sukarela, rahasia, dan tanpa stigma</strong>.
+            </p>
+            <p class="mt-4 text-base leading-relaxed text-forest/75">
+              <strong class="font-semibold text-forest">POCI</strong> berarti teko teh — benda sederhana yang selalu
+              hadir saat orang duduk bersama. Dari situlah program <strong class="font-semibold text-forest">SI POCI
+              BERTASBIH</strong> lahir: menjadikan percakapan tentang HIV serumah dengan obrolan sehari-hari, bukan
+              topik yang disembunyikan.
+            </p>
+            <p class="mt-4 text-base leading-relaxed text-forest/75">
+              Program ini menyatukan informasi, edukasi, pemeriksaan, akses layanan, dan pendampingan ODHIV dalam satu
+              gerakan yang melibatkan remaja, tenaga kesehatan, keluarga, dan masyarakat Kabupaten Lombok Timur.
+            </p>
+
+            <figure class="mt-8 rounded-2xl border-l-4 border-gold bg-sand/70 px-6 py-5">
+              <blockquote class="font-display text-lg italic leading-snug text-forest">
+                “HIV bukan alasan untuk menjauhi seseorang. Ketidaktahuan yang menular, bukan orangnya.”
+              </blockquote>
+            </figure>
+          </div>
+
+          <div class="reveal space-y-4">
+            <div class="rounded-2xl border border-forest/10 bg-white/70 p-6 shadow-soft">
+              <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-moss">Nama resmi program inovasi</p>
+              <p class="mt-3 font-display text-xl font-semibold leading-snug text-forest">
+                Sistem Informasi Peduli ODHIV dan Cegah Infeksi melalui Bersama Edukasi, Remaja, Tes, Akses,
+                Screening, Terapi, dan Bangun Inklusi HIV.
+              </p>
+              <p class="mt-4 text-xs font-medium text-forest/50">Kabupaten Lombok Timur, Provinsi Nusa Tenggara Barat</p>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div class="rounded-2xl border border-forest/10 bg-white/70 p-5">
+                <span class="grid h-10 w-10 place-items-center rounded-lg bg-forest/10 text-forest">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10Z" />
+                  </svg>
+                </span>
+                <h3 class="mt-3 font-semibold text-forest">Berbasis masyarakat</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-forest/70">Warga, komunitas, dan tenaga kesehatan bergerak bersama.</p>
+              </div>
+
+              <div class="rounded-2xl border border-forest/10 bg-white/70 p-5">
+                <span class="grid h-10 w-10 place-items-center rounded-lg bg-forest/10 text-forest">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4Z" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                </span>
+                <h3 class="mt-3 font-semibold text-forest">Kerahasiaan dijaga</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-forest/70">Hasil tes dan data pribadi tidak dibagikan tanpa persetujuan.</p>
+              </div>
+
+              <div class="rounded-2xl border border-forest/10 bg-white/70 p-5">
+                <span class="grid h-10 w-10 place-items-center rounded-lg bg-forest/10 text-forest">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 6h16M4 12h10M4 18h7" />
+                    <circle cx="18" cy="16" r="3" />
+                  </svg>
+                </span>
+                <h3 class="mt-3 font-semibold text-forest">Ramah informasi</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-forest/70">Bahasa sehari-hari, bukan istilah medis yang membingungkan.</p>
+              </div>
+
+              <div class="rounded-2xl border border-forest/10 bg-white/70 p-5">
+                <span class="grid h-10 w-10 place-items-center rounded-lg bg-forest/10 text-forest">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M8 21v-2a4 4 0 0 1 4-4h0a4 4 0 0 1 4 4v2" />
+                    <circle cx="12" cy="7" r="4" />
+                    <path d="M17 8h4M19 6v4" />
+                  </svg>
+                </span>
+                <h3 class="mt-3 font-semibold text-forest">Inklusif</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-forest/70">ODHIV didampingi, bukan dikucilkan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PILAR BERTASBIH ============ -->
+    <section id="pilar" class="relative scroll-mt-24 overflow-hidden bg-sand/60 py-20 lg:py-28">
+      <div class="motif pointer-events-none absolute inset-0 opacity-50" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-6xl px-5">
+        <div class="reveal mx-auto max-w-2xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-clay">Bagian dari nama, bagian dari gerakan</p>
+          <h2 class="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight text-forest sm:text-5xl">
+            Sembilan pilar BERTASBIH
+          </h2>
+          <p class="mt-5 text-base leading-relaxed text-forest/70">
+            Setiap huruf dalam nama program adalah satu langkah nyata — bukan sekadar akronim di atas kertas.
+          </p>
+        </div>
+
+        <div class="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- B -->
+          <article class="reveal group rounded-2xl border border-forest/10 bg-cream p-6 transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="font-display text-5xl font-semibold leading-none text-clay/30 transition group-hover:text-clay">B</span>
+            <h3 class="mt-4 font-semibold text-forest">Bersama</h3>
+            <p class="mt-2 text-sm leading-relaxed text-forest/70">Warga, remaja, tenaga kesehatan, dan komunitas berjalan bersama.</p>
+          </article>
+
+          <!-- E -->
+          <article class="reveal group rounded-2xl border border-forest/10 bg-cream p-6 transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="font-display text-5xl font-semibold leading-none text-clay/30 transition group-hover:text-clay">E</span>
+            <h3 class="mt-4 font-semibold text-forest">Edukasi</h3>
+            <p class="mt-2 text-sm leading-relaxed text-forest/70">Informasi HIV yang benar, sederhana, dan bebas mitos.</p>
+          </article>
+
+          <!-- R -->
+          <article class="reveal group rounded-2xl border border-forest/10 bg-cream p-6 transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="font-display text-5xl font-semibold leading-none text-clay/30 transition group-hover:text-clay">R</span>
+            <h3 class="mt-4 font-semibold text-forest">Remaja</h3>
+            <p class="mt-2 text-sm leading-relaxed text-forest/70">Generasi muda sebagai agen perubahan di sekolah dan lingkungan.</p>
+          </article>
+
+          <!-- T -->
+          <article class="reveal group rounded-2xl border border-forest/10 bg-cream p-6 transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="font-display text-5xl font-semibold leading-none text-clay/30 transition group-hover:text-clay">T</span>
+            <h3 class="mt-4 font-semibold text-forest">Tes</h3>
+            <p class="mt-2 text-sm leading-relaxed text-forest/70">Pemeriksaan HIV cepat, terjangkau, dan dirahasiakan.</p>
+          </article>
+
+          <!-- A -->
+          <article class="reveal group rounded-2xl border border-forest/10 bg-cream p-6 transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="font-display text-5xl font-semibold leading-none text-clay/30 transition group-hover:text-clay">A</span>
+            <h3 class="mt-4 font-semibold text-forest">Akses</h3>
+            <p class="mt-2 text-sm leading-relaxed text-forest/70">Layanan mudah dijangkau, termasuk lewat penjangkauan lapangan.</p>
+          </article>
+
+          <!-- S -->
+          <article class="reveal group rounded-2xl border border-forest/10 bg-cream p-6 transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="font-display text-5xl font-semibold leading-none text-clay/30 transition group-hover:text-clay">S</span>
+            <h3 class="mt-4 font-semibold text-forest">Screening</h3>
+            <p class="mt-2 text-sm leading-relaxed text-forest/70">Deteksi dini pada kelompok berisiko dan ibu hamil.</p>
+          </article>
+
+          <!-- B -->
+          <article class="reveal group rounded-2xl border border-forest/10 bg-cream p-6 transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="font-display text-5xl font-semibold leading-none text-clay/30 transition group-hover:text-clay">B</span>
+            <h3 class="mt-4 font-semibold text-forest">Bangun</h3>
+            <p class="mt-2 text-sm leading-relaxed text-forest/70">Membangun dukungan masyarakat dan keluarga yang peduli tanpa menghakimi.</p>
+          </article>
+
+          <!-- I -->
+          <article class="reveal group rounded-2xl border border-forest/10 bg-cream p-6 transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="font-display text-5xl font-semibold leading-none text-clay/30 transition group-hover:text-clay">I</span>
+            <h3 class="mt-4 font-semibold text-forest">Inklusi</h3>
+            <p class="mt-2 text-sm leading-relaxed text-forest/70">Ruang aman dan kesempatan setara agar ODHIV tidak dikucilkan.</p>
+          </article>
+
+          <!-- H -->
+          <article class="reveal group rounded-2xl border border-forest/10 bg-forest p-6 text-cream transition hover:-translate-y-1 hover:shadow-soft">
+            <span class="font-display text-5xl font-semibold leading-none text-gold/40 transition group-hover:text-gold">H</span>
+            <h3 class="mt-4 font-semibold">HIV</h3>
+            <p class="mt-2 text-sm leading-relaxed text-cream/70">Penanganan HIV yang berkelanjutan, bermartabat, dan berbasis bukti.</p>
+          </article>
+        </div>
+
+        <p class="reveal mt-8 text-center text-xs font-medium text-forest/65">
+          Catatan: “Screening” dalam nama resmi dipahami sebagai skrining/deteksi dini.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ ALUR LAYANAN ============ -->
+    <section id="alur" class="scroll-mt-24 py-20 lg:py-28">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="reveal flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+          <div class="max-w-xl">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-clay">Alur layanan</p>
+            <h2 class="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight text-forest sm:text-5xl">
+              Empat langkah,<br />satu pendampingan.
+            </h2>
+          </div>
+          <p class="max-w-sm text-sm leading-relaxed text-forest/65">
+            Setiap tahap didampingi. Kamu tidak harus menjalani semuanya sendirian — mulai dari langkah yang paling nyaman.
+          </p>
+        </div>
+
+        <ol class="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          <li class="reveal relative rounded-2xl border border-forest/10 bg-white/70 p-6">
+            <span class="grid h-11 w-11 place-items-center rounded-full bg-forest font-display text-lg font-semibold text-cream">1</span>
+            <h3 class="mt-5 text-lg font-semibold text-forest">Kenali</h3>
+            <p class="mt-2 text-sm leading-relaxed text-forest/70">Edukasi HIV, cara penularan, pencegahan, dan penilaian risiko pribadi.</p>
+            <span class="mt-4 inline-block rounded-full bg-sand px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-forest/70">Edukasi</span>
+          </li>
+
+          <li class="reveal relative rounded-2xl border border-forest/10 bg-white/70 p-6">
+            <span class="grid h-11 w-11 place-items-center rounded-full bg-forest font-display text-lg font-semibold text-cream">2</span>
+            <h3 class="mt-5 text-lg font-semibold text-forest">Periksa</h3>
+            <p class="mt-2 text-sm leading-relaxed text-forest/70">Tes HIV cepat dengan konseling sebelum dan sesudah. Hasil dijaga rahasia.</p>
+            <span class="mt-4 inline-block rounded-full bg-sand px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-forest/70">Tes &amp; skrining</span>
+          </li>
+
+          <li class="reveal relative rounded-2xl border border-forest/10 bg-white/70 p-6">
+            <span class="grid h-11 w-11 place-items-center rounded-full bg-forest font-display text-lg font-semibold text-cream">3</span>
+            <h3 class="mt-5 text-lg font-semibold text-forest">Terapi</h3>
+            <p class="mt-2 text-sm leading-relaxed text-forest/70">Bila hasil reaktif, dirujuk ke layanan pengobatan ARV dan didampingi agar terapi teratur.</p>
+            <span class="mt-4 inline-block rounded-full bg-sand px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-forest/70">Rujukan &amp; ARV</span>
+          </li>
+
+          <li class="reveal relative rounded-2xl border border-forest/10 bg-forest p-6 text-cream">
+            <span class="grid h-11 w-11 place-items-center rounded-full bg-gold font-display text-lg font-semibold text-forest">4</span>
+            <h3 class="mt-5 text-lg font-semibold">Dampingi</h3>
+            <p class="mt-2 text-sm leading-relaxed text-cream/75">Dukungan psikososial, komunitas sebaya, dan penguatan keluarga agar inklusi nyata.</p>
+            <span class="mt-4 inline-block rounded-full bg-cream/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-cream/80">Pendampingan</span>
+          </li>
+        </ol>
+
+        <!-- Layanan konkret -->
+        <div class="reveal mt-14 rounded-3xl border border-forest/10 bg-sand/60 p-7 sm:p-10">
+          <h3 class="font-display text-2xl font-semibold text-forest">Bentuk kegiatan di lapangan</h3>
+          <ul class="mt-6 grid gap-x-8 gap-y-4 text-sm text-forest/75 sm:grid-cols-2">
+            <li class="flex gap-3">
+              <svg viewBox="0 0 20 20" class="mt-0.5 h-4 w-4 shrink-0 text-clay" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Penjangkauan lapangan ke komunitas dan lokasi berkumpul warga
+            </li>
+            <li class="flex gap-3">
+              <svg viewBox="0 0 20 20" class="mt-0.5 h-4 w-4 shrink-0 text-clay" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Edukasi remaja di sekolah, pesantren, dan organisasi kepemudaan
+            </li>
+            <li class="flex gap-3">
+              <svg viewBox="0 0 20 20" class="mt-0.5 h-4 w-4 shrink-0 text-clay" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Pemeriksaan HIV dan konseling bersama fasilitas kesehatan
+            </li>
+            <li class="flex gap-3">
+              <svg viewBox="0 0 20 20" class="mt-0.5 h-4 w-4 shrink-0 text-clay" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Pendampingan ODHIV untuk kepatuhan terapi dan kualitas hidup
+            </li>
+            <li class="flex gap-3">
+              <svg viewBox="0 0 20 20" class="mt-0.5 h-4 w-4 shrink-0 text-clay" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Penguatan dukungan keluarga dan masyarakat sekitar ODHIV
+            </li>
+            <li class="flex gap-3">
+              <svg viewBox="0 0 20 20" class="mt-0.5 h-4 w-4 shrink-0 text-clay" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Kampanye “tanpa stigma” bersama tokoh agama dan tokoh masyarakat
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MITOS & FAKTA ============ -->
+    <section id="mitos" class="relative scroll-mt-24 overflow-hidden bg-forest py-20 text-cream lg:py-28">
+      <div class="motif-light pointer-events-none absolute inset-0 opacity-70" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-6xl px-5">
+        <div class="reveal max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-gold">Mitos &amp; fakta</p>
+          <h2 class="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
+            Yang benar tentang HIV.
+          </h2>
+          <p class="mt-5 text-base leading-relaxed text-cream/70">
+            Stigma sering tumbuh dari informasi yang salah. Ini yang perlu diketahui.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-4 lg:grid-cols-2">
+          <details class="group reveal rounded-2xl border border-cream/15 bg-cream/5 p-6 open:bg-cream/10">
+            <summary class="flex cursor-pointer items-start justify-between gap-4">
+              <span>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-gold">Mitos</span>
+                <span class="mt-1 block font-semibold text-cream">HIV menular lewat jabat tangan atau berbagi makanan.</span>
+              </span>
+              <svg viewBox="0 0 20 20" class="mt-1 h-5 w-5 shrink-0 text-gold transition group-open:rotate-45" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg>
+            </summary>
+            <p class="mt-4 border-t border-cream/10 pt-4 text-sm leading-relaxed text-cream/75">
+              <strong class="text-cream">Fakta:</strong> HIV tidak menular melalui kontak sosial sehari-hari, pelukan,
+              atau berbagi makanan dan alat makan. Penularan terjadi melalui hubungan seks tanpa pengaman,
+              penggunaan alat suntik bergantian, transfusi darah yang tidak terskrining, serta dari ibu ke anak
+              selama kehamilan, persalinan, atau menyusui.
+            </p>
+          </details>
+
+          <details class="group reveal rounded-2xl border border-cream/15 bg-cream/5 p-6 open:bg-cream/10">
+            <summary class="flex cursor-pointer items-start justify-between gap-4">
+              <span>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-gold">Mitos</span>
+                <span class="mt-1 block font-semibold text-cream">ODHIV tidak bisa hidup normal lagi.</span>
+              </span>
+              <svg viewBox="0 0 20 20" class="mt-1 h-5 w-5 shrink-0 text-gold transition group-open:rotate-45" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg>
+            </summary>
+            <p class="mt-4 border-t border-cream/10 pt-4 text-sm leading-relaxed text-cream/75">
+              <strong class="text-cream">Fakta:</strong> Dengan pengobatan ARV yang teratur, jumlah virus dapat
+              ditekan hingga tidak terdeteksi. Kondisi ini membuat ODHIV bisa hidup sehat dan produktif, serta
+              tidak menularkan HIV melalui hubungan seksual (Undetectable = Untransmittable).
+            </p>
+          </details>
+
+          <details class="group reveal rounded-2xl border border-cream/15 bg-cream/5 p-6 open:bg-cream/10">
+            <summary class="flex cursor-pointer items-start justify-between gap-4">
+              <span>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-gold">Mitos</span>
+                <span class="mt-1 block font-semibold text-cream">Tes HIV mahal, menyakitkan, dan hasilnya disebar.</span>
+              </span>
+              <svg viewBox="0 0 20 20" class="mt-1 h-5 w-5 shrink-0 text-gold transition group-open:rotate-45" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg>
+            </summary>
+            <p class="mt-4 border-t border-cream/10 pt-4 text-sm leading-relaxed text-cream/75">
+              <strong class="text-cream">Fakta:</strong> Tes HIV cepat dan sederhana, tersedia di banyak Puskesmas
+              dan fasilitas kesehatan. Hasil tes bersifat rahasia dan diberikan melalui konseling. Pemeriksaan
+              HIV di fasilitas kesehatan pemerintah umumnya tidak dipungut biaya.
+            </p>
+          </details>
+
+          <details class="group reveal rounded-2xl border border-cream/15 bg-cream/5 p-6 open:bg-cream/10">
+            <summary class="flex cursor-pointer items-start justify-between gap-4">
+              <span>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-gold">Mitos</span>
+                <span class="mt-1 block font-semibold text-cream">Orang dengan HIV pasti langsung terlihat sakit.</span>
+              </span>
+              <svg viewBox="0 0 20 20" class="mt-1 h-5 w-5 shrink-0 text-gold transition group-open:rotate-45" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg>
+            </summary>
+            <p class="mt-4 border-t border-cream/10 pt-4 text-sm leading-relaxed text-cream/75">
+              <strong class="text-cream">Fakta:</strong> Seseorang bisa hidup dengan HIV bertahun-tahun tanpa gejala.
+              Karena itu, tes adalah satu-satunya cara mengetahui status. Semakin cepat diketahui, semakin cepat
+              penanganan dan semakin baik hasilnya.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRIVASI ============ -->
+    <section class="py-16 lg:py-20">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="reveal grid gap-8 rounded-3xl border border-forest/10 bg-white/70 p-7 sm:p-10 lg:grid-cols-[1fr_1.2fr] lg:items-center">
+          <div>
+            <div class="inline-flex items-center gap-2 rounded-full bg-forest/10 px-3.5 py-1.5 text-xs font-semibold text-forest">
+              <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="11" width="14" height="9" rx="2" />
+                <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+              </svg>
+              Privasi &amp; kerahasiaan
+            </div>
+            <h2 class="mt-4 font-display text-3xl font-semibold leading-tight text-forest sm:text-4xl">
+              Statusmu bukan konsumsi publik.
+            </h2>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-2xl bg-sand/70 p-5">
+              <h3 class="text-sm font-bold text-forest">Tanpa data sensitif</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-forest/70">Halaman ini tidak meminta status HIV, nama, atau data medis apa pun.</p>
+            </div>
+            <div class="rounded-2xl bg-sand/70 p-5">
+              <h3 class="text-sm font-bold text-forest">Pendampingan terjaga</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-forest/70">Identitas peserta layanan hanya diketahui pihak yang berkepentingan.</p>
+            </div>
+            <div class="rounded-2xl bg-sand/70 p-5">
+              <h3 class="text-sm font-bold text-forest">Persetujuan dulu</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-forest/70">Publikasi cerita atau foto hanya dilakukan dengan izin tertulis.</p>
+            </div>
+            <div class="rounded-2xl bg-sand/70 p-5">
+              <h3 class="text-sm font-bold text-forest">Rujukan resmi</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-forest/70">Penanganan medis dilakukan oleh fasilitas kesehatan berwenang.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NILAI INOVASI ============ -->
+    <section id="nilai" class="scroll-mt-24 py-20 lg:py-28">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="reveal max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-clay">Nilai inovasi</p>
+          <h2 class="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight text-forest sm:text-5xl">
+            Mengapa berbeda,<br />mengapa relevan.
+          </h2>
+          <p class="mt-5 text-base leading-relaxed text-forest/70">
+            Inovasi ini tidak berhenti pada nama. Ia menyatukan pendekatan kesehatan, budaya lokal, dan
+            keterlibatan masyarakat dalam satu alur yang bisa dijalankan.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-4 md:grid-cols-2">
+          <article class="reveal rounded-2xl border border-forest/10 bg-white/70 p-7">
+            <div class="flex items-center gap-3">
+              <span class="grid h-9 w-9 place-items-center rounded-lg bg-clay/10 text-clay">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 8v5M12 16h.01" /></svg>
+              </span>
+              <h3 class="font-semibold text-forest">Masalah yang disasar</h3>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-forest/70">
+              Informasi HIV yang keliru, rasa takut dan stigma, keterlambatan tes, serta putusnya pengobatan
+              membuat penanganan HIV tidak optimal.
+            </p>
+          </article>
+
+          <article class="reveal rounded-2xl border border-forest/10 bg-white/70 p-7">
+            <div class="flex items-center gap-3">
+              <span class="grid h-9 w-9 place-items-center rounded-lg bg-moss/10 text-moss">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" /><circle cx="12" cy="12" r="3.5" /></svg>
+              </span>
+              <h3 class="font-semibold text-forest">Solusi yang ditawarkan</h3>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-forest/70">
+              Satu sistem informasi terpadu plus gerakan masyarakat yang menghubungkan edukasi, tes, akses
+              layanan, terapi, dan pendampingan.
+            </p>
+          </article>
+
+          <article class="reveal rounded-2xl border border-forest/10 bg-white/70 p-7">
+            <div class="flex items-center gap-3">
+              <span class="grid h-9 w-9 place-items-center rounded-lg bg-gold/20 text-forest">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-4-2.5-7-6-7-10a7 7 0 0 1 14 0c0 4-3 7.5-7 10Z" /><path d="M9 11l2 2 4-4" /></svg>
+              </span>
+              <h3 class="font-semibold text-forest">Keunikan</h3>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-forest/70">
+              Identitas lokal “POCI” yang membumi, akronim BERTASBIH yang memandu setiap tahap layanan, dan
+              bahasa kampanye yang tidak menghakimi.
+            </p>
+          </article>
+
+          <article class="reveal rounded-2xl border border-forest/10 bg-white/70 p-7">
+            <div class="flex items-center gap-3">
+              <span class="grid h-9 w-9 place-items-center rounded-lg bg-forest/10 text-forest">
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16" /><path d="M8 15l3-4 3 2 4-6" /></svg>
+              </span>
+              <h3 class="font-semibold text-forest">Dampak yang dituju</h3>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-forest/70">
+              Deteksi dini meningkat, kepatuhan terapi membaik, dan stigma di masyarakat menurun sehingga ODHIV
+              lebih mudah mengakses layanan.
+            </p>
+          </article>
+        </div>
+
+        <!-- Indikator -->
+        <div class="reveal mt-8 rounded-3xl bg-forest p-7 text-cream sm:p-10">
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
+            <div class="max-w-sm">
+              <h3 class="font-display text-2xl font-semibold">Indikator keberhasilan</h3>
+              <p class="mt-2 text-sm leading-relaxed text-cream/65">
+                Diukur melalui pencatatan layanan dan laporan berkala program.
+              </p>
+              <p class="mt-4 rounded-lg border border-gold/30 bg-gold/10 px-3 py-2 text-[11px] font-medium text-gold">
+                Angka target dan capaian diisi sesuai data resmi program.
+              </p>
+            </div>
+
+            <ul class="grid flex-1 gap-3 sm:grid-cols-2">
+              <li class="flex gap-3 rounded-xl bg-cream/5 px-4 py-3 text-sm text-cream/80">
+                <span class="font-display text-gold">01</span> Jumlah warga menerima edukasi HIV
+              </li>
+              <li class="flex gap-3 rounded-xl bg-cream/5 px-4 py-3 text-sm text-cream/80">
+                <span class="font-display text-gold">02</span> Jumlah tes HIV yang dilaksanakan
+              </li>
+              <li class="flex gap-3 rounded-xl bg-cream/5 px-4 py-3 text-sm text-cream/80">
+                <span class="font-display text-gold">03</span> Hasil reaktif yang dirujuk ke layanan ARV
+              </li>
+              <li class="flex gap-3 rounded-xl bg-cream/5 px-4 py-3 text-sm text-cream/80">
+                <span class="font-display text-gold">04</span> Tingkat kepatuhan terapi ODHIV
+              </li>
+              <li class="flex gap-3 rounded-xl bg-cream/5 px-4 py-3 text-sm text-cream/80">
+                <span class="font-display text-gold">05</span> Jumlah komunitas dan keluarga terlibat
+              </li>
+              <li class="flex gap-3 rounded-xl bg-cream/5 px-4 py-3 text-sm text-cream/80">
+                <span class="font-display text-gold">06</span> Penurunan kasus penolakan/stigma tercatat
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KONTAK / CTA ============ -->
+    <section id="kontak" class="scroll-mt-24 pb-20 lg:pb-28">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="reveal relative overflow-hidden rounded-[2rem] border border-forest/10 bg-gradient-to-br from-sand via-cream to-sand p-8 shadow-soft sm:p-12">
+          <div class="motif pointer-events-none absolute inset-0 opacity-60" aria-hidden="true"></div>
+
+          <div class="relative grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-clay">Mari bicara</p>
+              <h2 class="mt-4 font-display text-4xl font-semibold leading-tight tracking-tight text-forest sm:text-5xl">
+                Ada yang ingin<br />ditanyakan?
+              </h2>
+              <p class="mt-5 max-w-md text-base leading-relaxed text-forest/70">
+                Tim VCT siap mendengarkan tanpa menghakimi. Kamu bisa bertanya tentang layanan tes, pendampingan,
+                atau cara datang ke layanan VCT di Puskesmas Masbagik Baru.
+              </p>
+
+              <div class="mt-7 flex flex-wrap gap-3">
+                <a href="https://wa.me/6287751028897?text=Halo%20VCT%20Masbagik%20Baru%2C%20saya%20ingin%20bertanya%20tentang%20layanan."
+                   class="inline-flex items-center gap-2.5 rounded-full bg-forest px-6 py-3.5 text-sm font-semibold text-cream transition hover:bg-moss">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.4 3.8 3.4 2.2.9 2.2.6 2.6.6.4 0 1.4-.5 1.6-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3Z" />
+                  </svg>
+                  Chat via WhatsApp
+                </a>
+                <a href="mailto:pkmmasbagikbaru@gmail.com" class="inline-flex items-center gap-2 rounded-full border-2 border-forest/20 px-6 py-3.5 text-sm font-semibold text-forest transition hover:border-forest/40">
+                  Kirim email
+                </a>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <div class="rounded-2xl border border-forest/10 bg-cream/90 p-5">
+                <div class="flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest text-moss">
+                  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5-7-11a7 7 0 0 1 14 0c0 6-7 11-7 11Z" /><circle cx="12" cy="10" r="2.5" /></svg>
+                  Puskesmas Masbagik Baru
+                </div>
+                <p class="mt-2 text-sm font-semibold text-forest">Jl. Raden Gde Malaya Kusuma, Masbagik Utara Baru</p>
+                <p class="mt-1 text-xs leading-relaxed text-forest/70">Kabupaten Lombok Timur, Nusa Tenggara Barat</p>
+                <p class="mt-2 text-xs font-semibold text-forest/70">
+                  <a href="tel:+6287751028897" class="hover:text-clay">0877-5102-8897</a>
+                </p>
+              </div>
+
+              <div class="rounded-2xl border border-forest/10 bg-cream/90 p-5">
+                <div class="flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest text-moss">
+                  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+                  Jam layanan informasi
+                </div>
+                <p class="mt-2 text-sm font-semibold text-forest">Senin–Jumat, 08.00–15.00 WITA</p>
+                <p class="mt-1 text-xs leading-relaxed text-forest/70">Di luar jam tersebut, pesan WhatsApp tetap kami terima.</p>
+              </div>
+
+              <div class="rounded-2xl border border-clay/20 bg-clay/5 p-5">
+                <div class="flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest text-clay">
+                  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 8v5M12 16h.01" /></svg>
+                  Kondisi darurat
+                </div>
+                <p class="mt-2 text-xs leading-relaxed text-forest/70">
+                  Untuk kebutuhan medis mendesak, segera hubungi fasilitas kesehatan terdekat atau layanan
+                  gawat darurat. Halaman ini bukan pengganti layanan medis.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="border-t border-forest/10 bg-cream">
+    <div class="mx-auto max-w-6xl px-5 py-12">
+      <div class="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
+        <div>
+          <div class="flex items-center gap-3">
+            <img src="asset/img/logo-vct-256.png" alt="Logo VCT Puskesmas Masbagik Baru" width="40" height="40"
+                 class="h-10 w-10 rounded-full bg-white ring-1 ring-forest/10" />
+            <span class="leading-tight">
+              <span class="block font-display text-lg font-semibold text-forest">VCT Puskesmas Masbagik Baru</span>
+              <span class="block text-[10px] font-semibold uppercase tracking-widest text-moss">Lombok Timur</span>
+            </span>
+          </div>
+          <p class="mt-4 max-w-sm text-sm leading-relaxed text-forest/65">
+            Layanan konseling dan tes HIV sukarela yang gratis, rahasia, dan tanpa stigma — sekaligus rumah bagi
+            program inovasi <strong class="font-semibold text-forest">SI POCI BERTASBIH</strong>.
+          </p>
+          <p class="mt-3 max-w-sm text-xs leading-relaxed text-forest/60">
+            <strong class="font-semibold text-forest/80">SI POCI BERTASBIH</strong> — Sistem Informasi Peduli ODHIV
+            dan Cegah Infeksi melalui Bersama Edukasi, Remaja, Tes, Akses, Screening, Terapi, dan Bangun Inklusi HIV.
+          </p>
+          <p class="mt-4 text-sm font-semibold text-forest/70">Puskesmas Masbagik Baru</p>
+          <p class="mt-1 text-xs leading-relaxed text-forest/60">
+            Jl. Raden Gde Malaya Kusuma, Masbagik Utara Baru,<br />Kabupaten Lombok Timur, NTB
+          </p>
+          <p class="mt-4 font-display text-sm italic text-forest/70">
+            “Bersama Peduli, Berani Tes, Patuh Terapi, Tanpa Stigma.”
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-widest text-forest/50">Navigasi</h3>
+          <ul class="mt-4 space-y-2.5 text-sm font-medium text-forest/75">
+            <li><a href="#tentang" class="hover:text-clay">Tentang</a></li>
+            <li><a href="#pilar" class="hover:text-clay">Pilar BERTASBIH</a></li>
+            <li><a href="#alur" class="hover:text-clay">Alur layanan</a></li>
+            <li><a href="#mitos" class="hover:text-clay">Mitos &amp; fakta</a></li>
+            <li><a href="blog.html" class="hover:text-clay">Blog &amp; video</a></li>
+            <li><a href="#kontak" class="hover:text-clay">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-widest text-forest/50">Kontak &amp; mitra</h3>
+          <ul class="mt-4 space-y-2.5 text-sm font-medium text-forest/75">
+            <li><a href="mailto:pkmmasbagikbaru@gmail.com" class="hover:text-clay">pkmmasbagikbaru@gmail.com</a></li>
+            <li><a href="tel:+6287751028897" class="hover:text-clay">0877-5102-8897</a></li>
+            <li><a href="https://instagram.com/vctpkmmasbagikbaru" target="_blank" rel="noopener" class="hover:text-clay">Instagram @vctpkmmasbagikbaru</a></li>
+            <li>Dinas Kesehatan Lombok Timur</li>
+            <li>KPA Kabupaten Lombok Timur</li>
+            <li>Komunitas peduli ODHIV</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-10 border-t border-forest/10 pt-6">
+        <p class="text-xs leading-relaxed text-forest/70">
+          <strong class="text-forest">Disclaimer:</strong> Informasi pada halaman ini bersifat edukatif dan tidak
+          menggantikan konsultasi, diagnosis, atau pengobatan oleh tenaga kesehatan. Untuk layanan dan informasi
+          resmi, silakan hubungi fasilitas kesehatan atau instansi kesehatan setempat.
+        </p>
+        <div class="mt-4 flex flex-col gap-2 text-xs text-forest/65 sm:flex-row sm:items-center sm:justify-between">
+          <p>&copy; <span id="tahun">2026</span> VCT Puskesmas Masbagik Baru &middot; SI POCI BERTASBIH &middot; Lombok Timur</p>
+          <p>Dibuat untuk masyarakat. Dijaga untuk martabat.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="asset/js/site.js"></script>
+</body>
+</html>

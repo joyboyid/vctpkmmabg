@@ -1,0 +1,191 @@
+PROJECT PLAN — VCT PUSKESMAS MASBAGIK BARU
+==========================================
+Terakhir diperbarui : 14 Desember 2026
+Target eksekusi     : 15 Desember 2026, pagi
+Status proyek       : Rebranding selesai, lanjut pendalaman konten VCT
+
+
+1. STATUS SAAT INI
+------------------
+Selesai:
+- Rebranding dari SI POCI BERTASBIH menjadi VCT Puskesmas Masbagik Baru.
+- Logo JPEG dikonversi ke PNG transparan (512 px + 256 px), favicon, dan apple-touch-icon.
+- Palet warna mengikuti logo: navy #14285C, biru #204598, merah #CE1126.
+- index.html, blog.html, post.html sudah memakai header, footer, meta, dan warna baru.
+- Hero index sekarang berfokus pada layanan VCT.
+- SI POCI BERTASBIH tetap dipertahankan sebagai program inovasi:
+  tentang, 9 pilar, alur, mitos, privasi, nilai inovasi, blog & video.
+- Instagram @vctpkmmasbagikbaru ditambahkan di footer.
+- README.md sudah diperbarui.
+
+Belum selesai / masih umum:
+- Isi layanan VCT belum spesifik (jam layanan, syarat datang, alur konseling, jadwal tes).
+- Belum ada foto kegiatan atau video asli.
+- Belum ada halaman khusus "Layanan" (saat ini masih menyatu di landing page).
+
+
+2. TUJUAN EKSEKUSI BESOK
+------------------------
+1. Membuat bagian "Layanan VCT" yang jelas dan bisa dipakai calon klien.
+2. Menjelaskan alur konseling dan tes secara berurutan, tanpa menakut-nakuti.
+3. Menampilkan jam layanan, lokasi, dan jadwal tes yang benar.
+4. Menyiapkan konten blog/video yang relevan dengan layanan VCT.
+5. Memastikan situs tetap cepat, rapi di ponsel, dan bebas data pasien.
+
+
+3. DATA YANG PERLU DISIAPKAN DULU
+---------------------------------
+Isi bagian ini sebelum mulai menulis. Bila belum ada, gunakan penanda
+[KONFIRMASI] di situs dan jangan mengarang angka.
+
+[ ] Jam layanan VCT per hari (Senin–Jumat? Sabtu? jam istirahat?)
+[ ] Jadwal tes HIV / jam khusus tes (kalau berbeda dari jam layanan umum)
+[ ] Syarat datang: KTP? rujukan? usia minimal? boleh tanpa rujukan?
+[ ] Apakah tes langsung di Puskesmas atau dirujuk ke lab/fasilitas lain?
+[ ] Lama tunggu hasil tes (mis. 15–30 menit atau 1 hari)
+[ ] Alur konseling: pra-tes, tes, pasca-tes, rujukan bila reaktif
+[ ] Nama/jabatan penanggung jawab layanan VCT (untuk halaman kontak)
+[ ] Nomor WhatsApp khusus VCT atau tetap 0877-5102-8897?
+[ ] Foto kegiatan / ruang konseling (dengan izin tertulis)
+[ ] Video pendek yang sudah jadi (30–60 detik, 9:16, MP4)
+
+
+4. RENCANA EKSEKUSI
+-------------------
+
+### Langkah 1 — Tambah section "Layanan VCT" di index.html
+Letak: setelah section Tentang (#tentang), sebelum Pilar BERTASBIH (#pilar).
+
+Isi section:
+[ ] Judul: "Layanan VCT untuk siapa saja"
+[ ] 4 kartu layanan:
+    - Konseling pra-tes
+    - Tes HIV cepat & rahasia
+    - Konseling pasca-tes
+    - Rujukan & pendampingan ARV
+[ ] Satu baris ringkas: "Sukarela, rahasia, tanpa stigma."
+[ ] Tombol "Jadwalkan konseling" ke WhatsApp.
+[ ] Tombol "Lihat alur lengkap" ke #alur.
+[ ] Tambahkan "Layanan VCT" ke navigasi desktop dan menu seluler.
+[ ] Sesuaikan id section agar tidak bentrok (mis. id="layanan").
+
+Kriteria selesai:
+- Section terbaca jelas dalam 10 detik pertama.
+- Tidak ada klaim medis yang belum dipastikan.
+- Tampil rapi di 390 px, 1024 px, dan 1440 px.
+
+
+### Langkah 2 — Perjelas alur konseling & tes
+Perbarui section #alur yang sudah ada.
+
+[ ] Ganti 4 langkah menjadi alur VCT yang lebih konkret:
+    1. Hubungi / datang
+    2. Konseling pra-tes
+    3. Tes HIV
+    4. Hasil & rencana berikutnya
+[ ] Tambahkan estimasi waktu per langkah (mis. 10 menit, 15 menit).
+[ ] Jelaskan bahwa hasil reaktif tidak langsung berarti AIDS.
+[ ] Jelaskan bahwa hasil non-reaktif tetap perlu pencegahan.
+[ ] Tambahkan catatan: konseling dan tes bersifat sukarela.
+[ ] Pastikan bahasa tidak menghakimi dan tidak menakut-nakuti.
+
+Kriteria selesai:
+- Alur bisa diikuti tanpa perlu bertanya ke petugas.
+- Tidak ada janji hasil atau diagnosis di situs.
+
+
+### Langkah 3 — Jam layanan & jadwal tes
+[ ] Perbarui kartu kontak "Jam layanan informasi":
+    - Jam layanan umum
+    - Jam khusus tes HIV (bila ada)
+    - Jam istirahat
+[ ] Tambahkan catatan "Datang di luar jam? Kirim pesan WhatsApp."
+[ ] Bila ada jadwal tes keliling/mobile VCT, tambahkan kartu "Jadwal terdekat".
+[ ] Jangan menampilkan jadwal yang belum dikonfirmasi.
+[ ] Perbarui teks yang sama di blog.html dan post.html bila perlu.
+
+Kriteria selesai:
+- Jam layanan konsisten di ketiga halaman.
+- Tidak ada jam fiktif atau jam lama yang tertinggal.
+
+
+### Langkah 4 — Konten blog & video
+[ ] Ganti 1–2 contoh video dengan video asli bila sudah tersedia.
+[ ] Tambah minimal 1 artikel tips baru yang menjawab pertanyaan umum VCT,
+    misalnya: "Apa yang terjadi saat pertama kali datang ke VCT?"
+[ ] Tambah 1 micro blog: "Tes HIV tidak perlu puasa."
+[ ] Pastikan semua video 30–60 detik, 9:16, MP4, idealnya < 8 MB.
+[ ] Perbarui `src` di asset/data/posts.js.
+[ ] Cek modal video dan tautan `blog.html?video=...`.
+
+Kriteria selesai:
+- Video bisa diputar tanpa kotak hitam rusak.
+- Tidak ada wajah/pasien tanpa izin tertulis.
+
+
+### Langkah 5 — Teknis & SEO
+[ ] Tambahkan `og:image` memakai `asset/img/logo-vct.png` (atau foto resmi).
+[ ] Pastikan title/description tiap halaman menyebut "VCT Masbagik Baru".
+[ ] Tambahkan alamat lengkap ke schema/JSON-LD bila diinginkan.
+[ ] Cek favicon di tab browser.
+[ ] Cek tautan WhatsApp, telepon, email, dan Instagram.
+[ ] Kompres gambar/foto baru sebelum dimasukkan.
+[ ] Pastikan situs tetap bisa dibuka lewat `file://` maupun server lokal.
+
+
+### Langkah 6 — QA sebelum publikasi
+[ ] Desktop 1440 px.
+[ ] Tablet 1024 px.
+[ ] Ponsel 390 px.
+[ ] Menu seluler buka/tutup.
+[ ] Modal video buka/tutup (tombol ×, Esc, klik latar).
+[ ] Halaman post.html?id=... valid.
+[ ] Halaman post.html?id=tidak-ada menampilkan pesan tidak ditemukan.
+[ ] Cek keyboard: semua tombol dan tautan bisa difokuskan.
+[ ] Cek kontras teks pada latar navy dan merah.
+[ ] Cek tidak ada placeholder [KONFIRMASI] yang tertinggal.
+
+
+5. DEFINITION OF DONE
+---------------------
+- Pengunjung paham apa itu VCT dan cara datang, tanpa harus menghubungi dulu.
+- Jam layanan, alur, dan jadwal tes sudah sesuai data resmi.
+- Blog dan galeri video berfungsi dengan konten terbaru.
+- Tidak ada data pasien, foto tanpa izin, atau klaim medis berlebihan.
+- Tampilan konsisten di ponsel, tablet, dan desktop.
+
+
+6. CATATAN ETIKA
+----------------
+- Situs tidak boleh meminta status HIV, nama, atau data medis.
+- Hasil tes hanya boleh dibuka oleh petugas berwenang.
+- Foto/video hanya dipublikasikan dengan izin tertulis.
+- Sertakan disclaimer medis di setiap halaman.
+- Bahasa kampanye: mengajak, bukan menghakimi.
+
+
+7. FILE YANG AKAN DISENTUH
+--------------------------
+- index.html                  -> section Layanan VCT, nav, alur, kontak
+- blog.html                   -> judul/kontak/jam layanan bila berubah
+- post.html                   -> kontak/jam layanan bila berubah
+- asset/data/posts.js         -> artikel & video baru
+- asset/img/                  -> foto/logo tambahan
+- asset/video/                -> video MP4 baru
+- README.md                   -> dokumentasi konten baru
+- project-plan.txt            -> centang progres saat eksekusi
+
+
+8. URUTAN KERJA PAGI
+--------------------
+08.00  Konfirmasi data di bagian 3.
+08.30  Kerjakan section Layanan VCT + nav.
+09.30  Perbarui alur konseling dan jam layanan.
+10.30  Tambah/ubah konten blog & video.
+11.00  QA desktop, tablet, ponsel.
+11.30  Rapikan README dan centang project-plan.
+12.00  Siap dipresentasikan / dipublikasikan.
+
+Bila data belum lengkap saat mulai, kerjakan dulu bagian yang tidak
+membutuhkan angka resmi (struktur section, alur, bahasa), lalu isi
+angka setelah dikonfirmasi.
