@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pamflet VCT Puskesmas Masbagik Baru — SI POCI BERTASBIH</title>
+  <meta name="description" content="Pamflet A4 dua halaman layanan VCT Puskesmas Masbagik Baru dan program SI POCI BERTASBIH. Siap cetak atau disimpan sebagai PDF." />
+  <meta name="theme-color" content="#1E32D4" />
+
+  <link rel="icon" type="image/png" href="asset/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       PAMFLET CETAK — VCT PUSKESMAS MASBAGIK BARU
+       Format : A4 portrait, 2 halaman (depan & belakang)
+       Tema   : brosur editorial — krem, biru royal, pink, peach
+       ============================================================ */
+
+    :root {
+      --cream: #F5F1E6;
+      --cream-deep: #EDE7D7;
+      --blue: #1E32D4;
+      --blue-deep: #16249E;
+      --pink: #F0A2B7;
+      --peach: #E7A077;
+      --ink: #141519;
+      --muted: rgba(20, 21, 25, .68);
+      --line: rgba(20, 21, 25, .22);
+      --line-light: rgba(245, 241, 230, .28);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { background: #C9C9C4; }
+
+    body {
+      font-family: "Archivo", ui-sans-serif, system-ui, sans-serif;
+      color: var(--ink);
+      background: #C9C9C4;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    /* ---------- Bilah alat layar (tidak tercetak) ---------- */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 24px;
+      background: var(--ink);
+      color: var(--cream);
+      font-size: 13px;
+      letter-spacing: .01em;
+    }
+    .toolbar strong { font-weight: 700; }
+    .toolbar span { color: rgba(245, 241, 230, .62); }
+    .toolbar button {
+      appearance: none;
+      border: 0;
+      cursor: pointer;
+      border-radius: 999px;
+      background: var(--pink);
+      color: var(--ink);
+      font: 700 13px/1 "Archivo", sans-serif;
+      letter-spacing: .02em;
+      padding: 11px 20px;
+      transition: background .15s ease, transform .15s ease;
+    }
+    .toolbar button:hover { background: var(--peach); transform: translateY(-1px); }
+    .toolbar button:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }
+
+    .stage { padding: 26px 12px 60px; overflow-x: auto; }
+
+    /* ---------- Lembar A4 ---------- */
+    .sheet {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto 26px;
+      overflow: hidden;
+      background: var(--cream);
+      box-shadow: 0 30px 80px -40px rgba(0, 0, 0, .55), 0 2px 6px rgba(0, 0, 0, .12);
+      display: flex;
+      flex-direction: column;
+    }
+    .sheet:last-child { margin-bottom: 0; }
+
+    /* Pita warna di tepi atas */
+    .strip { display: flex; height: 18px; flex: none; }
+    .strip i { display: block; height: 100%; }
+    .strip .s-blue { width: 34%; background: var(--blue); }
+    .strip .s-pink { width: 26%; background: var(--pink); }
+    .strip .s-peach { width: 18%; background: var(--peach); }
+    .strip .s-ink { width: 22%; background: var(--ink); }
+
+    /* Tab warna di tepi kanan */
+    .edge {
+      position: absolute;
+      top: 18px;
+      right: 0;
+      display: flex;
+      flex-direction: column;
+      z-index: 3;
+    }
+    .edge i { display: block; width: 10px; }
+    .edge .e-blue { height: 88px; background: var(--blue); }
+    .edge .e-pink { height: 56px; background: var(--pink); }
+    .edge .e-peach { height: 34px; background: var(--peach); }
+
+    /* ---------- Kepala halaman ---------- */
+    .masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 16px 46px 16px 40px;
+      border-bottom: 2px solid var(--ink);
+      flex: none;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 0 0 1px rgba(20, 21, 25, .12);
+    }
+    .brand-name {
+      display: block;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: -.02em;
+      text-transform: uppercase;
+    }
+    .brand-sub {
+      display: block;
+      margin-top: 3px;
+      font-size: 8.5px;
+      font-weight: 600;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .masthead-meta { text-align: right; flex: none; }
+    .masthead-meta small {
+      display: block;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .masthead-meta strong {
+      display: block;
+      margin-top: 2px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -.04em;
+      color: var(--blue);
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 218px;
+      gap: 26px;
+      padding: 30px 46px 30px 40px;
+      flex: 1;
+      min-height: 0;
+    }
+    .hero-copy { display: flex; flex-direction: column; min-width: 0; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .eyebrow::before {
+      content: "";
+      width: 26px; height: 2px;
+      background: var(--blue);
+    }
+
+    .display {
+      margin-top: 16px;
+      font-size: 150px;
+      font-weight: 900;
+      line-height: .8;
+      letter-spacing: -.065em;
+      text-transform: uppercase;
+    }
+    .display .line { display: block; }
+    .display .line-blue { color: var(--blue); }
+    .display .line-small {
+      margin-top: 12px;
+      font-size: 47px;
+      line-height: .95;
+      letter-spacing: -.045em;
+      color: var(--ink);
+    }
+    .display .line-small em {
+      font-style: normal;
+      background: linear-gradient(transparent 62%, var(--pink) 62%, var(--pink) 92%, transparent 92%);
+    }
+
+    .lede {
+      margin-top: 22px;
+      max-width: 420px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .lede strong { color: var(--ink); font-weight: 700; }
+
+    .stats {
+      display: flex;
+      gap: 0;
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      list-style: none;
+    }
+    .stats li {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      padding-right: 20px;
+    }
+    .stats li + li {
+      padding-left: 20px;
+      border-left: 1px solid var(--line);
+    }
+    .stats b {
+      font-size: 27px;
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -.05em;
+      color: var(--blue);
+    }
+    .stats span {
+      max-width: 82px;
+      font-size: 7.5px;
+      font-weight: 600;
+      line-height: 1.25;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .pullquote {
+      margin-top: auto;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-family: "Fraunces", Georgia, serif;
+      font-style: italic;
+      font-size: 17px;
+      line-height: 1.35;
+      max-width: 400px;
+      color: var(--ink);
+    }
+    .pullquote span {
+      display: block;
+      margin-top: 7px;
+      font-family: "Archivo", sans-serif;
+      font-style: normal;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* Panel "01" */
+    .hero-panel {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      padding: 20px 20px 22px;
+      background: var(--blue);
+      color: var(--cream);
+    }
+    .panel-num {
+      margin-left: -5px;
+      font-size: 146px;
+      font-weight: 800;
+      line-height: .76;
+      letter-spacing: -.07em;
+      color: var(--pink);
+    }
+    .panel-label {
+      margin-top: 14px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--peach);
+    }
+    .panel-title {
+      margin-top: 5px;
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -.03em;
+      text-transform: uppercase;
+    }
+    .panel-text {
+      margin-top: 12px;
+      font-size: 9.5px;
+      line-height: 1.5;
+      color: rgba(245, 241, 230, .88);
+    }
+    .panel-text strong { color: #fff; }
+    .panel-flags {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line-light);
+      list-style: none;
+      display: grid;
+      gap: 6px;
+    }
+    .panel-flags li {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10.5px;
+      font-weight: 600;
+    }
+    .panel-flags svg { width: 12px; height: 12px; flex: none; color: var(--pink); }
+    .panel-foot {
+      margin-top: auto;
+      padding-top: 12px;
+      font-size: 8.5px;
+      line-height: 1.45;
+      color: rgba(245, 241, 230, .72);
+    }
+    .panel-foot strong { color: #fff; letter-spacing: .01em; }
+
+    .panel-quote {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--line-light);
+      font-family: "Fraunces", Georgia, serif;
+      font-style: italic;
+      font-size: 13px;
+      line-height: 1.3;
+      color: var(--cream);
+    }
+    .panel-quote + .panel-foot {
+      margin-top: 0;
+      border-top: 0;
+      padding-top: 10px;
+    }
+
+    /* ---------- Layanan singkat ---------- */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      margin: 0 40px 26px;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--line);
+      flex: none;
+    }
+    .service {
+      padding: 15px 18px 17px;
+      border-left: 6px solid transparent;
+    }
+    .service + .service { border-top: 0; }
+    .service:nth-child(1) { border-left-color: var(--blue); }
+    .service:nth-child(2) { border-left-color: var(--pink); }
+    .service:nth-child(3) { border-left-color: var(--peach); }
+    .service h3 {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -.01em;
+      text-transform: uppercase;
+    }
+    .service p {
+      margin-top: 5px;
+      font-size: 9.5px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    /* ---------- Kontak (blok peach) ---------- */
+    .contact {
+      flex: none;
+      background: var(--peach);
+      padding: 24px 46px 22px 40px;
+    }
+    .contact-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 13px;
+      border-bottom: 1px solid rgba(20, 21, 25, .28);
+    }
+    .contact-top h2 {
+      font-size: 30px;
+      font-weight: 900;
+      line-height: .9;
+      letter-spacing: -.045em;
+      word-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .contact-top h2 span { color: var(--blue); }
+    .contact-top p {
+      max-width: 250px;
+      font-size: 9px;
+      line-height: 1.45;
+      text-align: right;
+      color: rgba(20, 21, 25, .7);
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr .95fr;
+      gap: 22px;
+      padding-top: 13px;
+    }
+    .contact-col h4 {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 8px;
+      font-weight: 800;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: rgba(20, 21, 25, .62);
+    }
+    .contact-col h4 svg { width: 12px; height: 12px; }
+    .contact-col p {
+      margin-top: 5px;
+      font-size: 10px;
+      line-height: 1.45;
+    }
+    .contact-col .big {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: -.02em;
+    }
+    .contact-col a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(20, 21, 25, .35); }
+    .contact-note {
+      margin-top: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 11px;
+      border-top: 1px solid rgba(20, 21, 25, .28);
+      font-size: 8px;
+      letter-spacing: .02em;
+      color: rgba(20, 21, 25, .62);
+    }
+    .wa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      background: var(--ink);
+      color: var(--cream);
+      border-radius: 999px;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .wa-btn svg { width: 13px; height: 13px; color: var(--pink); }
+
+    /* ---------- Kaki halaman ---------- */
+    .sheet-foot {
+      flex: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 0 46px 0 40px;
+      height: 26px;
+      font-size: 7.5px;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .sheet-foot .pg { color: var(--blue); font-weight: 800; }
+
+    /* ============================================================
+       HALAMAN 2
+       ============================================================ */
+
+    .masthead--slim {
+      padding-top: 11px;
+      padding-bottom: 11px;
+      border-bottom: 1px solid var(--line);
+    }
+    .masthead--slim .brand img { width: 28px; height: 28px; }
+    .masthead--slim .brand-name { font-size: 10px; letter-spacing: .12em; }
+    .masthead--slim .brand-sub { font-size: 7px; letter-spacing: .18em; }
+    .slim-nav {
+      display: flex;
+      gap: 14px;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .slim-nav b { color: var(--blue); }
+
+    .sec {
+      padding: 18px 46px 20px 40px;
+      position: relative;
+      flex: none;
+    }
+    .sec-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 12px;
+    }
+    .sec-num {
+      flex: none;
+      font-size: 74px;
+      font-weight: 800;
+      line-height: .74;
+      letter-spacing: -.07em;
+    }
+    .sec-head-copy { padding-top: 3px; }
+    .sec-kicker {
+      font-size: 8px;
+      font-weight: 800;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
+    .sec h2 {
+      margin-top: 3px;
+      font-size: 24px;
+      font-weight: 900;
+      line-height: .95;
+      letter-spacing: -.04em;
+      text-transform: uppercase;
+    }
+    .sec-sub {
+      margin-top: 5px;
+      max-width: 430px;
+      font-size: 9px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    /* 02 — Alur (pink) */
+    .sec--alur { background: var(--pink); }
+    .sec--alur .sec-num { color: var(--cream); }
+    .sec--alur .sec-kicker { color: var(--ink); }
+    .sec--alur .sec-sub { color: rgba(20, 21, 25, .7); }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      list-style: none;
+      padding-top: 12px;
+      border-top: 1px solid rgba(20, 21, 25, .26);
+    }
+    .step {
+      padding: 9px 10px 11px;
+      background: rgba(245, 241, 230, .5);
+      border-top: 3px solid var(--ink);
+    }
+    .step:nth-child(2) { border-top-color: var(--blue); }
+    .step:nth-child(3) { border-top-color: var(--ink); }
+    .step:nth-child(4) { border-top-color: var(--blue); }
+    .step span {
+      display: block;
+      font-size: 8px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      color: var(--blue);
+    }
+    .step h3 {
+      margin-top: 2px;
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: -.02em;
+      text-transform: uppercase;
+    }
+    .step p {
+      margin-top: 4px;
+      font-size: 8.6px;
+      line-height: 1.42;
+      color: rgba(20, 21, 25, .75);
+    }
+    .sec-note {
+      margin-top: 9px;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      font-size: 8.2px;
+      line-height: 1.4;
+      color: rgba(20, 21, 25, .7);
+    }
+    .sec-note b { color: var(--ink); }
+    .sec-note svg { flex: none; width: 11px; height: 11px; margin-top: 1px; }
+
+    /* 03 — Pilar (krem) */
+    .sec--pilar .sec-num { color: var(--peach); }
+    .sec--pilar { flex: 1; display: flex; flex-direction: column; }
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      column-gap: 18px;
+      list-style: none;
+      flex: none;
+      align-content: start;
+    }
+    .pillar {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      padding: 8px 0 8px;
+      border-top: 1px solid var(--line);
+    }
+    .p-letter {
+      flex: none;
+      width: 25px;
+      font-size: 25px;
+      font-weight: 900;
+      line-height: .8;
+      letter-spacing: -.04em;
+      color: var(--blue);
+    }
+    .pillar h3 {
+      font-size: 10.5px;
+      font-weight: 800;
+      line-height: 1.1;
+      text-transform: uppercase;
+      letter-spacing: .01em;
+    }
+    .pillar p {
+      margin-top: 2px;
+      font-size: 8px;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+    .pillar--hl {
+      background: var(--blue);
+      color: var(--cream);
+      margin-top: -1px;
+      padding: 8px 8px 8px;
+      border-top-color: var(--blue);
+    }
+    .pillar--hl .p-letter { color: var(--pink); }
+    .pillar--hl p { color: rgba(245, 241, 230, .78); }
+
+    .why {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+    }
+    .why article {
+      position: relative;
+      padding-left: 11px;
+    }
+    .why article::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 2px;
+      width: 5px;
+      height: 5px;
+      background: var(--peach);
+    }
+    .why h3 {
+      font-size: 8px;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .why p {
+      margin-top: 2px;
+      font-size: 7.8px;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+
+    .activities {
+      margin-top: auto;
+      padding-top: 11px;
+      border-top: 1px solid var(--line);
+    }    .activities h3 {
+      font-size: 8px;
+      font-weight: 800;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .activities ul {
+      margin-top: 7px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3px 18px;
+      list-style: none;
+    }
+    .activities li {
+      position: relative;
+      padding-left: 10px;
+      font-size: 7.8px;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+    .activities li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 4px;
+      width: 4px;
+      height: 4px;
+      background: var(--blue);
+    }
+    .expansi {
+      margin-top: 8px;
+      font-size: 6.8px;
+      line-height: 1.4;
+      color: rgba(20, 21, 25, .5);
+    }
+
+    /* 04 — Mitos (biru) */
+    .sec--mitos {
+      background: var(--blue);
+      color: var(--cream);
+      padding-bottom: 14px;
+    }
+    .sec--mitos .sec-num { color: var(--peach); }
+    .sec--mitos .sec-kicker { color: var(--pink); }
+    .sec--mitos .sec-sub { color: rgba(245, 241, 230, .7); }
+    .myths {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: 22px;
+      list-style: none;
+      padding-top: 10px;
+      border-top: 1px solid var(--line-light);
+    }
+    .myth {
+      display: flex;
+      gap: 8px;
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(245, 241, 230, .16);
+    }
+    .myth .x {
+      flex: none;
+      width: 15px; height: 15px;
+      border-radius: 50%;
+      background: var(--pink);
+      color: var(--ink);
+      display: grid;
+      place-items: center;
+      font-size: 9px;
+      font-weight: 900;
+      line-height: 1;
+      margin-top: 1px;
+    }
+    .myth b {
+      display: block;
+      font-size: 9.5px;
+      line-height: 1.25;
+      font-weight: 700;
+    }
+    .myth p {
+      margin-top: 2px;
+      font-size: 8.2px;
+      line-height: 1.35;
+      color: rgba(245, 241, 230, .76);
+    }
+    .myth p strong { color: #fff; font-weight: 700; }
+
+    .cta-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line-light);
+    }
+    .cta-line p {
+      font-family: "Fraunces", Georgia, serif;
+      font-style: italic;
+      font-size: 12.5px;
+      line-height: 1.2;
+      color: var(--cream);
+    }
+    .cta-line p small {
+      display: block;
+      margin-top: 2px;
+      font-family: "Archivo", sans-serif;
+      font-style: normal;
+      font-size: 7.5px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: rgba(245, 241, 230, .6);
+    }
+    .cta-line .wa-btn { background: var(--pink); color: var(--ink); flex: none; }
+    .cta-line .wa-btn svg { color: var(--blue); }
+
+    .disclaimer {
+      margin-top: 7px;
+      font-size: 6.8px;
+      line-height: 1.4;
+      color: rgba(245, 241, 230, .5);
+    }
+
+    /* ---------- Cetak ---------- */
+    @page { size: A4 portrait; margin: 0; }
+
+    @media print {
+      html, body { background: #fff; }
+      .toolbar { display: none !important; }
+      .stage { padding: 0; overflow: visible; }
+      .sheet {
+        width: 210mm;
+        height: 296.8mm;
+        margin: 0;
+        box-shadow: none;
+        break-after: page;
+        page-break-after: always;
+      }
+      .sheet:last-child { break-after: auto; page-break-after: auto; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="toolbar">
+    <div>
+      <strong>Pamflet VCT Puskesmas Masbagik Baru</strong>
+      <span>&nbsp;·&nbsp;2 halaman A4 · cetak: ukuran A4, margin none, aktifkan background graphics</span>
+    </div>
+    <button type="button" onclick="window.print()">Cetak / Simpan PDF</button>
+  </div>
+
+  <div class="stage">
+
+    <!-- ============================================================
+         HALAMAN 1 — DEPAN
+         ============================================================ -->
+    <article class="sheet" aria-label="Halaman depan pamflet">
+      <div class="strip" aria-hidden="true">
+        <i class="s-blue"></i><i class="s-pink"></i><i class="s-peach"></i><i class="s-ink"></i>
+      </div>
+      <div class="edge" aria-hidden="true">
+        <i class="e-blue"></i><i class="e-pink"></i><i class="e-peach"></i>
+      </div>
+
+      <header class="masthead">
+        <div class="brand">
+          <img src="asset/img/logo-vct-256.png" alt="Logo VCT Puskesmas Masbagik Baru" width="42" height="42" />
+          <div>
+            <span class="brand-name">VCT Puskesmas Masbagik Baru</span>
+            <span class="brand-sub">Lombok Timur · Nusa Tenggara Barat</span>
+          </div>
+        </div>
+        <div class="masthead-meta">
+          <small>Pamflet layanan</small>
+          <strong>2026</strong>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Konseling &amp; tes HIV sukarela</p>
+
+          <h1 class="display">
+            <span class="line">Tes</span>
+            <span class="line line-blue">HIV</span>
+            <span class="line line-small">Tanpa <em>takut.</em></span>
+          </h1>
+
+          <p class="lede">
+            Konseling dan tes HIV sukarela yang <strong>gratis, rahasia, dan tanpa menghakimi</strong> —
+            didampingi sejak sebelum tes sampai keputusan berikutnya.
+          </p>
+
+          <ul class="stats">
+            <li><b>9</b><span>pilar program BERTASBIH</span></li>
+            <li><b>4</b><span>langkah layanan VCT</span></li>
+            <li><b>0</b><span>stigma di ruang layanan</span></li>
+          </ul>
+
+          <blockquote class="pullquote">
+            “HIV bukan alasan untuk menjauhi seseorang. Ketidaktahuan yang menular, bukan orangnya.”
+            <span>VCT Puskesmas Masbagik Baru</span>
+          </blockquote>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="panel-num" aria-hidden="true">01</div>
+          <p class="panel-label">Siapa kami</p>
+          <p class="panel-title">Layanan<br />VCT</p>
+          <p class="panel-text">
+            <strong>VCT</strong> (Voluntary Counseling and Testing) adalah layanan konseling dan tes HIV
+            yang bersifat sukarela. Tiga prinsipnya: <strong>sukarela, rahasia, dan tanpa stigma</strong>.
+          </p>
+
+          <ul class="panel-flags">
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Gratis
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Rahasia
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4L16 6" /></svg>
+              Tanpa stigma
+            </li>
+          </ul>
+
+          <p class="panel-quote">“Satu percakapan, satu pemeriksaan, satu langkah yang kamu kendalikan.”</p>
+
+          <p class="panel-foot">
+            Rumah bagi program inovasi<br />
+            <strong>SI POCI BERTASBIH</strong><br />
+            Bersama Peduli, Berani Tes, Patuh Terapi, Tanpa Stigma.
+          </p>
+        </aside>
+      </section>
+
+      <section class="services" aria-label="Layanan singkat">
+        <article class="service">
+          <h3>Konseling</h3>
+          <p>Pra-tes dan pasca-tes, dengan bahasa sehari-hari yang mudah dipahami.</p>
+        </article>
+        <article class="service">
+          <h3>Tes HIV</h3>
+          <p>Pemeriksaan cepat dan terjangkau. Hasil hanya dibuka lewat konseling.</p>
+        </article>
+        <article class="service">
+          <h3>Pendampingan</h3>
+          <p>Rujukan ARV, dukungan sebaya, dan penguatan keluarga.</p>
+        </article>
+      </section>
+
+      <section class="contact" aria-label="Kontak dan jam layanan">
+        <div class="contact-top">
+          <h2>Mari <span>bicara.</span></h2>
+          <p>Tim VCT siap mendengarkan tanpa menghakimi. Kamu boleh bertanya lebih dulu sebelum memutuskan tes.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-col">
+            <h4>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5-7-11a7 7 0 0 1 14 0c0 6-7 11-7 11Z" /><circle cx="12" cy="10" r="2.5" /></svg>
+              Datang
+            </h4>
+            <p class="big">Puskesmas Masbagik Baru</p>
+            <p>Jl. Raden Gde Malaya Kusuma,<br />Masbagik Utara Baru<br />Lombok Timur, NTB</p>
+          </div>
+
+          <div class="contact-col">
+            <h4>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z" /></svg>
+              Hubungi
+            </h4>
+            <p class="big"><a href="tel:+6287751028897">0877-5102-8897</a></p>
+            <p><a href="mailto:pkmmasbagikbaru@gmail.com">pkmmasbagikbaru@gmail.com</a></p>
+            <p><a href="https://instagram.com/vctpkmmasbagikbaru">@vctpkmmasbagikbaru</a></p>
+          </div>
+
+          <div class="contact-col">
+            <h4>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+              Jam layanan
+            </h4>
+            <p class="big">Senin–Jumat<br />08.00–15.00 WITA</p>
+            <p>Di luar jam tersebut, pesan WhatsApp tetap kami terima.</p>
+          </div>
+        </div>
+
+        <div class="contact-note">
+          <span>Sukarela · Rahasia · Tanpa stigma &nbsp;—&nbsp; VCT Puskesmas Masbagik Baru</span>
+          <a class="wa-btn" href="https://wa.me/6287751028897?text=Halo%20VCT%20Masbagik%20Baru%2C%20saya%20ingin%20bertanya%20tentang%20layanan.">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.4 3.8 3.4 2.2.9 2.2.6 2.6.6.4 0 1.4-.5 1.6-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3Z" /></svg>
+            Chat via WhatsApp
+          </a>
+        </div>
+      </section>
+
+      <footer class="sheet-foot">
+        <span>VCT &amp; SI POCI BERTASBIH · Lombok Timur</span>
+        <span class="pg">01 / 02</span>
+      </footer>
+    </article>
+
+    <!-- ============================================================
+         HALAMAN 2 — BELAKANG
+         ============================================================ -->
+    <article class="sheet" aria-label="Halaman belakang pamflet">
+      <div class="strip" aria-hidden="true">
+        <i class="s-ink"></i><i class="s-pink"></i><i class="s-blue"></i><i class="s-peach"></i>
+      </div>
+
+      <header class="masthead masthead--slim">
+        <div class="brand">
+          <img src="asset/img/logo-vct-256.png" alt="" width="28" height="28" />
+          <div>
+            <span class="brand-name">VCT Masbagik Baru</span>
+            <span class="brand-sub">Layanan · Pilar · Mitos</span>
+          </div>
+        </div>
+        <nav class="slim-nav" aria-label="Isi halaman">
+          <span><b>02</b> Alur</span>
+          <span><b>03</b> Pilar</span>
+          <span><b>04</b> Mitos</span>
+        </nav>
+      </header>
+
+      <!-- 02 — ALUR -->
+      <section class="sec sec--alur" aria-labelledby="judul-alur">
+        <div class="sec-head">
+          <div class="sec-num" aria-hidden="true">02</div>
+          <div class="sec-head-copy">
+            <p class="sec-kicker">Alur layanan</p>
+            <h2 id="judul-alur">Empat langkah,<br />satu pendampingan.</h2>
+            <p class="sec-sub">Setiap tahap didampingi. Mulai dari langkah yang paling nyaman — konseling dan tes bersifat sukarela.</p>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span>LANGKAH 01</span>
+            <h3>Kenali</h3>
+            <p>Edukasi HIV, cara penularan, pencegahan, dan penilaian risiko pribadi.</p>
+          </li>
+          <li class="step">
+            <span>LANGKAH 02</span>
+            <h3>Periksa</h3>
+            <p>Tes HIV cepat, dengan konseling sebelum dan sesudah. Hasil dijaga rahasia.</p>
+          </li>
+          <li class="step">
+            <span>LANGKAH 03</span>
+            <h3>Terapi</h3>
+            <p>Bila hasil reaktif, dirujuk ke layanan ARV dan didampingi agar terapi teratur.</p>
+          </li>
+          <li class="step">
+            <span>LANGKAH 04</span>
+            <h3>Dampingi</h3>
+            <p>Dukungan psikososial, komunitas sebaya, dan penguatan keluarga.</p>
+          </li>
+        </ol>
+
+        <p class="sec-note">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7" /><path d="M10 6.5v4M10 13.2h.01" /></svg>
+          <span><b>Hasil reaktif bukan berarti AIDS.</b> Hasil non-reaktif tetap perlu pencegahan. Tes hanya dibuka oleh petugas berwenang.</span>
+        </p>
+      </section>
+
+      <!-- 03 — PILAR -->
+      <section class="sec sec--pilar" aria-labelledby="judul-pilar">
+        <div class="sec-head">
+          <div class="sec-num" aria-hidden="true">03</div>
+          <div class="sec-head-copy">
+            <p class="sec-kicker">Bagian dari nama, bagian dari gerakan</p>
+            <h2 id="judul-pilar">Sembilan pilar<br />BERTASBIH</h2>
+            <p class="sec-sub">Setiap huruf dalam nama program adalah satu langkah nyata — bukan sekadar akronim di atas kertas.</p>
+          </div>
+        </div>
+
+        <ul class="pillars">
+          <li class="pillar"><span class="p-letter">B</span><div><h3>Bersama</h3><p>Warga, remaja, tenaga kesehatan, dan komunitas berjalan bersama.</p></div></li>
+          <li class="pillar"><span class="p-letter">E</span><div><h3>Edukasi</h3><p>Informasi HIV yang benar, sederhana, dan bebas mitos.</p></div></li>
+          <li class="pillar"><span class="p-letter">R</span><div><h3>Remaja</h3><p>Generasi muda sebagai agen perubahan di sekolah dan lingkungan.</p></div></li>
+          <li class="pillar"><span class="p-letter">T</span><div><h3>Tes</h3><p>Pemeriksaan HIV cepat, terjangkau, dan dirahasiakan.</p></div></li>
+          <li class="pillar"><span class="p-letter">A</span><div><h3>Akses</h3><p>Layanan mudah dijangkau, termasuk lewat penjangkauan lapangan.</p></div></li>
+          <li class="pillar"><span class="p-letter">S</span><div><h3>Screening</h3><p>Deteksi dini pada kelompok berisiko dan ibu hamil.</p></div></li>
+          <li class="pillar"><span class="p-letter">B</span><div><h3>Bangun</h3><p>Dukungan masyarakat dan keluarga yang peduli tanpa menghakimi.</p></div></li>
+          <li class="pillar"><span class="p-letter">I</span><div><h3>Inklusi</h3><p>Ruang aman dan kesempatan setara agar ODHIV tidak dikucilkan.</p></div></li>
+          <li class="pillar pillar--hl"><span class="p-letter">H</span><div><h3>HIV</h3><p>Penanganan berkelanjutan, bermartabat, dan berbasis bukti.</p></div></li>
+        </ul>
+
+        <div class="why">
+          <article>
+            <h3>Masalah yang disasar</h3>
+            <p>Informasi keliru, rasa takut, dan stigma membuat tes tertunda dan terapi terputus.</p>
+          </article>
+          <article>
+            <h3>Solusi yang ditawarkan</h3>
+            <p>Satu alur terpadu: edukasi, tes, akses layanan, terapi, dan pendampingan.</p>
+          </article>
+          <article>
+            <h3>Keunikan</h3>
+            <p>Identitas lokal “POCI”, akronim BERTASBIH, dan bahasa kampanye yang tidak menghakimi.</p>
+          </article>
+        </div>
+
+        <div class="activities">
+          <h3>Bentuk kegiatan di lapangan</h3>
+          <ul>
+            <li>Penjangkauan lapangan ke komunitas dan lokasi berkumpul warga</li>
+            <li>Edukasi remaja di sekolah, pesantren, dan organisasi kepemudaan</li>
+            <li>Pemeriksaan HIV dan konseling bersama fasilitas kesehatan</li>
+            <li>Pendampingan ODHIV untuk kepatuhan terapi dan kualitas hidup</li>
+            <li>Penguatan dukungan keluarga dan masyarakat sekitar ODHIV</li>
+            <li>Kampanye “tanpa stigma” bersama tokoh agama dan masyarakat</li>
+          </ul>
+          <p class="expansi">SI POCI BERTASBIH — Sistem Informasi Peduli ODHIV dan Cegah Infeksi melalui Bersama Edukasi, Remaja, Tes, Akses, Screening, Terapi, dan Bangun Inklusi HIV.</p>
+        </div>
+      </section>
+
+      <!-- 04 — MITOS -->
+      <section class="sec sec--mitos" aria-labelledby="judul-mitos">
+        <div class="sec-head">
+          <div class="sec-num" aria-hidden="true">04</div>
+          <div class="sec-head-copy">
+            <p class="sec-kicker">Mitos &amp; fakta</p>
+            <h2 id="judul-mitos">Yang benar<br />tentang HIV.</h2>
+            <p class="sec-sub">Stigma sering tumbuh dari informasi yang salah. Ini yang perlu diketahui.</p>
+          </div>
+        </div>
+
+        <ul class="myths">
+          <li class="myth">
+            <span class="x" aria-hidden="true">×</span>
+            <div><b>“HIV menular lewat jabat tangan atau berbagi makanan.”</b>
+              <p><strong>Fakta:</strong> HIV tidak menular lewat kontak sosial, pelukan, atau berbagi alat makan.</p>
+            </div>
+          </li>
+          <li class="myth">
+            <span class="x" aria-hidden="true">×</span>
+            <div><b>“Tes HIV mahal dan hasilnya disebar.”</b>
+              <p><strong>Fakta:</strong> Tes cepat dan terjangkau. Hasil bersifat rahasia dan diberikan lewat konseling.</p>
+            </div>
+          </li>
+          <li class="myth">
+            <span class="x" aria-hidden="true">×</span>
+            <div><b>“ODHIV tidak bisa hidup normal lagi.”</b>
+              <p><strong>Fakta:</strong> Dengan ARV teratur, virus dapat ditekan hingga tidak terdeteksi (U=U).</p>
+            </div>
+          </li>
+          <li class="myth">
+            <span class="x" aria-hidden="true">×</span>
+            <div><b>“Orang dengan HIV pasti langsung terlihat sakit.”</b>
+              <p><strong>Fakta:</strong> Bisa bertahun-tahun tanpa gejala. Tes adalah satu-satunya cara mengetahui status.</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="cta-line">
+          <p>“Bersama Peduli, Berani Tes, Patuh Terapi, Tanpa Stigma.”
+            <small>SI POCI BERTASBIH · Puskesmas Masbagik Baru</small>
+          </p>
+          <a class="wa-btn" href="https://wa.me/6287751028897?text=Halo%20VCT%20Masbagik%20Baru%2C%20saya%20ingin%20bertanya%20tentang%20layanan.">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.4 3.8 3.4 2.2.9 2.2.6 2.6.6.4 0 1.4-.5 1.6-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3Z" /></svg>
+            Tanya via WhatsApp
+          </a>
+        </div>
+
+        <p class="disclaimer">Pamflet ini bukan pengganti layanan medis. Untuk kebutuhan mendesak, hubungi fasilitas kesehatan terdekat.</p>
+      </section>
+
+      <footer class="sheet-foot">
+        <span>Jl. Raden Gde Malaya Kusuma · Masbagik Utara Baru · 0877-5102-8897</span>
+        <span class="pg">02 / 02</span>
+      </footer>
+    </article>
+
+  </div>
+</body>
+</html>
